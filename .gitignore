@@ -1,5 +1,13 @@
 node_modules
 /node_modules
-uploads/category/*.jpg
-uploads/products/*.png
 package-lock.json
+
+
+
+# Ignore all files in these folders
+uploads/category/*
+uploads/products/*
+
+# But keep this placeholder file
+!uploads/category/.gitkeep
+!uploads/products/.gitkeep
