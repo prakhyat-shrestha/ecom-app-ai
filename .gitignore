@@ -1,0 +1,5 @@
+node_modules
+/node_modules
+uploads/category/*.jpg
+uploads/products/*.png
+package-lock.json
